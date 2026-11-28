@@ -1,264 +1,175 @@
 # 👋 Hi, I'm Sima Mori
 
-### 💻 Full Stack Developer | Web Developer | Android Developer
+### 💻 AI/ML Developer | Full Stack Web Developer | Android Developer
+
+**Building Ideas into Real-World Applications 🚀**
 
 ---
 
 ## 🚀 About Me
 
-I'm a passionate developer who enjoys building modern, responsive, user-friendly, and functional applications.
+I'm a passionate developer who enjoys building modern, responsive, and user-friendly applications. I love exploring new technologies, solving problems, and continuously improving my development skills.
 
-I love turning ideas into real-world projects and continuously improving my development skills through hands-on experience.
-
-* 🎓 Diploma in Computer Engineering
-* 💻 Full Stack Development Enthusiast
-* 🌐 Web Developer
-* 📱 Android Developer
-* 🔥 Firebase Developer
-* 🚀 Project-Based Learner
-* 🧠 Problem Solver
-* 📚 Always Learning & Improving
+- 🎓 Diploma in Computer Engineering
+- 🤖 AI & Machine Learning
+- 🌐 Web Development
+- 💻 Full Stack Development
+- 📱 Android Development
+- 🔥 Firebase Development
+- 🧠 Problem Solver
+- 📚 Always Learning & Growing
 
 ---
 
-## 💼 Internship Experience
+## 💼 Work Experience
 
-### 🚀 DecodeLabs — Full Stack Developer
+### 🏢 Shakti Education
+**AI/ML & Web Development**
 
-Currently gaining practical experience through real-world web development projects.
+Working in Artificial Intelligence, Machine Learning, and Web Development.
 
-**Working with:**
+### 🚀 DecodeLabs
+**Full Stack Developer**
 
-* HTML
-* CSS
-* JavaScript
-* Firebase
-* Git & GitHub
-* Responsive Web Design
-* Project Development
-* Debugging & Problem Solving
+Hands-on experience in modern web development and real-world projects.
 
-### 📱 BytesBizz Technology LLP — Android Developer Intern
+### 📱 BytesBizz Technology LLP
+**Android Developer Intern**
 
-Gained practical experience in Android and application development.
-
-**Worked with:**
-
-* Java
-* Android Studio
-* XML
-* Firebase
-* Python
-* Application Development
+Practical experience in Android application development.
 
 ---
 
-# 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+**Programming Languages**
+- Java
+- Python
+- JavaScript
 
-* Java
-* JavaScript
-* Python
-* HTML5
-* CSS3
+**Frontend Development**
+- HTML5
+- CSS3
+- React.js
+- Angular
 
-### 🌐 Frontend
+**Backend Development**
+- Node.js
+- Express.js
 
-* HTML
-* CSS
-* JavaScript
-* React.js
-* Angular
+**AI & Machine Learning**
+- Artificial Intelligence
+- Machine Learning
 
-### ⚙️ Backend
+**Database & Services**
+- Firebase
+- MongoDB
+- MySQL
+- SQL
 
-* Node.js
-* Express.js
+**Mobile Development**
+- Android
+- Java
+- XML
 
-### 🗄️ Database & Services
-
-* Firebase
-* Firebase Authentication
-* Firebase Realtime Database
-* MongoDB
-* MySQL
-* SQL
-
-### 📱 Mobile Development
-
-* Android Development
-* Java
-* XML
-* Android Studio
-
-### 🔧 Tools
-
-* Git
-* GitHub
-* VS Code
-* Android Studio
+**Tools**
+- Git & GitHub
+- VS Code
+- Android Studio
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
 ### 📋 TaskFlow
-
 **Plan • Track • Complete**
 
-A modern task management web application created to help users organize daily tasks, manage priorities, and track progress.
+A modern task management web application.
 
-**Features:**
+**Features:** Dashboard, CRUD Operations, Search, Filters, Progress Tracking.
 
-* Interactive Dashboard
-* Create Tasks
-* Edit Tasks
-* Delete Tasks
-* Search
-* Filter
-* Progress Tracking
-* Responsive UI
-
-**Technology:** HTML • CSS • Vanilla JavaScript
-
----
+**Tech Stack:** HTML • CSS • JavaScript
 
 ### 💰 Expense Tracker
 
-A personal expense management application for tracking and analyzing daily expenses.
+A personal expense management application.
 
-**Features:**
+**Features:** Expense Management, Monthly Reports, Statistics, Search, Filters, Backend API.
 
-* Dashboard
-* Expense Management
-* Monthly Reports
-* Expense Statistics
-* Search & Filter
-* Edit & Delete
-* Notifications
-* Backend API
-
-**Technology:** HTML • CSS • JavaScript • Node.js • Express.js • JSON
-
----
+**Tech Stack:** HTML • CSS • JavaScript • Node.js • Express.js
 
 ### 🔄 SkillSwap Hub
-
 **Learn • Teach • Connect • Grow**
 
-A multi-user skill-sharing platform that allows users to share skills, discover new skills, connect with others, and exchange knowledge.
+A multi-user skill-sharing platform.
 
-**Features:**
+**Features:** Authentication, Profiles, Skill Listings, Swap Requests, Messaging, Reviews, Notifications.
 
-* User Authentication
-* User Profiles
-* Skill Listings
-* Skill Swap Requests
-* Messaging
-* Reviews & Ratings
-* Notifications
-* Real-Time Database
-
-**Technology:** HTML • CSS • Vanilla JavaScript • Firebase
-
----
+**Tech Stack:** HTML • CSS • JavaScript • Firebase
 
 ### 🤖 Campus AI
 
-A student-focused productivity dashboard designed around AI-powered academic tools.
+A student-focused productivity dashboard with AI-powered academic tools.
 
-**Features:**
+**Features:** AI Chat, PDF Summary, Notes Generator, Student Dashboard.
 
-* AI Chat
-* PDF Summary
-* Notes Generator
-* Student Dashboard
-* Firebase Integration
-
-**Technology:** HTML • CSS • JavaScript • Firebase
-
----
+**Tech Stack:** HTML • CSS • JavaScript • Firebase
 
 ### 🐍 Snake Game
 
 A classic Snake Game developed as an Android application.
 
-**Technology:** Java • Android Studio • XML
+**Tech Stack:** Java • Android Studio • XML
 
 ---
 
-# 📱 Other Projects
+## 📱 Other Projects
 
-* Todo List Android Application
-* Quiz Application
-* Slide Puzzle Game
-* Chat Application
-* Smart Attendance System
-* Portfolio Website
-
----
-
-# 🎯 2026 Goals
-
-* 🚀 Become a strong Full Stack Developer
-* 🌐 Build production-ready web applications
-* 📱 Improve Android Development
-* 🔥 Master Firebase
-* ⚙️ Strengthen Backend Development
-* 🧠 Improve Problem Solving
-* 📚 Learn new technologies
-* 💼 Gain real-world development experience
-* 🌟 Build more meaningful projects
-* 📈 Maintain consistent GitHub activity
+- Todo List Android Application
+- Quiz Application
+- Slide Puzzle Game
+- Chat Application
+- Smart Attendance System
+- Portfolio Website
 
 ---
 
-# 📚 Currently Learning
+## 📚 Currently Learning
 
-* Advanced JavaScript
-* React.js
-* Node.js
-* Express.js
-* Firebase
-* Backend Development
-* Full Stack Architecture
-* Modern Web Development
+- Artificial Intelligence & Machine Learning
+- Advanced JavaScript
+- React.js
+- Node.js & Express.js
+- Firebase
+- Backend Development
+- Full Stack Architecture
 
 ---
 
-# 💡 Development Philosophy
+## 🎯 2026 Goals
+
+- 🤖 Improve AI/ML Development Skills
+- 🌐 Build Advanced Web Applications
+- 💻 Become a Strong Full Stack Developer
+- 📱 Improve Android Development
+- 🔥 Master Firebase
+- 🧠 Improve Problem-Solving Skills
+- 🚀 Build Innovative Projects
+- 📈 Maintain Consistent GitHub Activity
+
+---
+
+## 💡 Development Philosophy
 
 > **"Don't just learn technology. Build something with it."**
-
-I believe the best way to learn development is by building real projects, solving real problems, debugging mistakes, and continuously improving.
-
----
-
-# 📊 GitHub Journey
-
-GitHub is where I document my development journey, experiment with new technologies, build projects, and continuously improve my coding skills.
 
 **Code → Build → Debug → Learn → Improve → Repeat 🚀**
 
 ---
 
-# 🌱 What I'm Looking For
+## 🤝 Let's Connect
 
-I'm interested in opportunities where I can:
-
-* Learn from experienced developers
-* Work on real-world projects
-* Improve my technical skills
-* Contribute to meaningful applications
-* Explore modern technologies
-* Grow as a Full Stack Developer
-
----
-
-# 🤝 Let's Connect
-
-I'm always interested in connecting with developers, learning from others, collaborating on projects, and exploring new opportunities.
+I'm always interested in connecting with developers, sharing ideas, collaborating on projects, and exploring new technologies.
 
 **Keep Learning • Keep Building • Keep Growing 🚀**
 
@@ -266,6 +177,6 @@ I'm always interested in connecting with developers, learning from others, colla
 
 ## ⭐ Thank You for Visiting My Profile!
 
-If you find my projects interesting, feel free to explore my repositories and follow my development journey.
+Feel free to explore my repositories and follow my development journey.
 
 ### 💙 Happy Coding!
